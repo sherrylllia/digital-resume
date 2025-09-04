@@ -1,0 +1,54 @@
+:root{
+    --bg:#f6f6f6;
+    --card:#fff;
+    --muted:#6b6b6b;
+    --primary:#2d3748;
+  }
+  
+  *{box-sizing:border-box}
+  html,body{margin:0;font-family:"Noto Sans TC",system-ui;background:var(--bg)}
+  
+  .wrap{
+    display:grid;
+    grid-template-columns:280px 1fr;
+    gap:24px;
+    padding:28px;
+    max-width:1000px;
+    margin:24px auto;
+  }
+  
+  .card{
+    background:var(--card);
+    padding:18px;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.05);
+  }
+  
+  .photo{
+    height:180px;
+    background:linear-gradient(135deg,#ddd,#bbb);
+    border-radius:8px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#666;
+  }
+  
+  h1{margin:12px 0 4px;font-size:20px}
+  .tagline{color:var(--muted);font-size:13px}
+  
+  section{
+    background:var(--card);
+    padding:18px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.04);
+    margin-bottom:16px;
+  }
+  
+  h2{margin:0 0 10px;font-size:16px;color:var(--primary)}
+  .item{padding:8px 0;border-top:1px dashed #eee}
+  .item:first-child{border-top:none}
+  .title{font-weight:700}
+  .meta{font-size:13px;color:var(--muted)}
+  .project-list{margin:0;padding-left:18px;color:var(--muted)}
+  
